@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="q3-2.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+        <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        #b1 {
+            border: none;
+            border-radius: 25px;
+            width: 150px;
+            background-color: rgb(83, 168, 83);
+            color: white;
+        }
+
+        #b1:hover {
+            opacity: 0.8;
+        }
+
+        a:hover {
+            color: rgb(83, 168, 83) !important;
+        }
+
+        #home {
+            color: rgb(83, 168, 83);
+        }
+
+        .logo {
+            color: rgb(83, 168, 83);
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+    <!-- Navbar -->
+    <nav class="navbar fixed-top navbar-expand-lg navbar-light bg-light">
+      <div class="container-fluid">
+        <a class="navbar-brand ms-3 logo" href="#">
+          <h2>MENTOR</h2>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto d-flex align-items-center gap-3 me-3">
+            <li class="nav-item"><a class="nav-link fs-5" href="#" id="home">Home</a></li>
+            <li class="nav-item"><a class="nav-link text-dark fs-5" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link text-dark fs-5" href="courses.html">Courses</a></li>
+            <li class="nav-item"><a class="nav-link text-dark fs-5" href="trainers.html">Trainers</a></li>
+            <li class="nav-item"><a class="nav-link text-dark fs-5" href="contact.html">Contact</a></li>
+          </ul>
+          <button class="p-1 ms-2" id="b1">Get Started</button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="first-div container text-center">
+      <div class="hero-text">
+        <p class="hero-title display-4 fw-bold">Learning Today,<br>Leading Tomorrow</p>
+        <h4 class="fw-lighter">We are team of talented designers making websites with Bootstrap</h4>
+        <button class="btn btn-success mt-3">Get Started</button>
+      </div>
+    </div>
+
+    <!-- About Section -->
+    <div class="second-div container my-5">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <img src="about-mentor" alt="About Mentor" class="img-fluid">
+        </div>
+        <div class="col-md-6">
+          <h2>Voluptatem dignissimos provident <br>quasi corporis</h2>
+          <p class="fst-italic">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+            et dolore magna aliqua.</p>
+          <p class="bullet">✔ Ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          <p class="bullet">✔ Duis aute irure dolor in reprehenderit in voluptate velit.</p>
+          <p class="bullet">✔ Irure dolor in voluptate trideta storacalaperda mastiro dolore eu fugiat nulla pariatur.</p>
+          <button class="btn btn-success mt-3">Read more</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats Section -->
+    <div class="third-div container">
+      <div class="row text-center">
+        <div class="col">
+          <p class="fs-3">1232<br><span class="fs-5">Students</span></p>
+        </div>
+        <div class="col">
+          <p class="fs-3">64<br><span class="fs-5">Courses</span></p>
+        </div>
+        <div class="col">
+          <p class="fs-3">42<br><span class="fs-5">Events</span></p>
+        </div>
+        <div class="col">
+          <p class="fs-3">24<br><span class="fs-5">Trainers</span></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Why Choose Us Section -->
+    <div class="fourth-div container">
+      <div class="card text-white bg-success p-3" style="width: 20rem;">
+        <h2>Why Choose Our Products?</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <button class="btn btn-light text-success">Learn More</button>
+      </div>
+
+      <!-- Cards -->
+      <div class="card p-3" style="width: 16rem;">
+        <img src="business-report.png" alt="" height="35px" width="35px" class="mx-auto d-block">
+        <h5 class="text-center mt-2">Corporis voluptates officia</h5>
+        <p class="text-center">Consequuntur sunt aut quasi enim aliquam quae harum pariatur laboris nisi ut aliquip</p>
+      </div>
+
+      <div class="card p-3" style="width: 16rem;">
+        <img src="diamond.png" alt="" height="35px" width="35px" class="mx-auto d-block">
+        <h5 class="text-center mt-2">Ullamco laboris ladore pan</h5>
+        <p class="text-center">Consequuntur sunt aut quasi enim aliquam quae harum pariatur laboris nisi ut aliquip</p>
+      </div>
+
+      <div class="card p-3" style="width: 16rem;">
+        <img src="opened-frontal-drawer.png" alt="" height="35px" width="35px" class="mx-auto d-block">
+        <h5 class="text-center mt-2">Labore consequatur incidid dolore</h5>
+        <p class="text-center">Consequuntur sunt aut quasi enim aliquam quae harum pariatur laboris nisi ut aliquip</p>
+      </div>
+    </div>
+
+    <!-- Courses Table Section -->
+    <div class="fifth-div container text-center">
+      <table class="table">
+        <tbody>
+          <tr>
+            <td><button class="btn btn-outline-success">Lorem Ipsum</button></td>
+            <td><button class="btn btn-outline-success">Dolor Sitema</button></td>
+            <td><button class="btn btn-outline-success">Sed perspiciatis</button></td>
+            <td><button class="btn btn-outline-success">Magni Dolores</button></td>
+          </tr>
+          <tr>
+            <td><button class="btn btn-outline-success">Nemo Enim</button></td>
+            <td><button class="btn btn-outline-success">Eiusmod Tempor</button></td>
+            <td><button class="btn btn-outline-success">Midela Teren</button></td>
+            <td><button class="btn btn-outline-success">Pira Neve</button></td>
+          </tr>
+          <tr>
+            <td><button class="btn btn-outline-success">Dirada Pack</button></td>
+            <td><button class="btn btn-outline-success">Moton Ideal</button></td>
+            <td><button class="btn btn-outline-success">Verdo Park</button></td>
+            <td><button class="btn btn-outline-success">Flavor Nivelanda</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- More sections (Sixth, Seventh, Footer, etc.) can follow same pattern -->
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"></script>
+</body>
+</html>

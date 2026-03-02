@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.parent{
+    height: 1000px;
+}
+.item{
+    height: 650px;
+    width: 100%;
+    background-color: #406B5A;
+    display: flex;
+}
+.item-2{
+    display: flex;
+    gap: 35px;
+    color: white;
+    margin-left: 630px;
+    margin-top: 30px;
+}
+.item-3{
+    margin-top: 30px;
+}

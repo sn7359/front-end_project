@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.main{
+    background-color: #406B5A;
+    width: 100%;
+    height: 650px;
+    position: relative;
+    color: white;
+}
+.top-bar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 80px;
+}
+.logo{
+    font-size: 28px;
+    font-weight: bold;
+}
+.nav-menu{
+    display: flex;
+    gap: 40px;
+    justify-content: flex-end;
+    margin-left: auto;
+}
+.nav-item{
+    opacity: 0.5;
+    cursor: pointer;
+}
+.icons{
+    display: flex;
+    gap: 20px;
+}
+.icon{
+    width: 24px;
+    cursor: pointer;
+}
+.content{
+    position: content;
+    top: 150px;
+    left: 80px;
+}
+.main-heading{
+    font-size: 48px;
+    line-height: 1.2;
+}
+.sub-text{
+    margin-top: 20px;
+    font-size: 16px;
+    line-height: 1.6;
+    opacity: 0.8;
+}
+.cta-buttons{
+    margin-top: 40px;
+    display: flex;
+    gap: 20px;
+}
+.btn{
+    height: 50px;
+    width: 120px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+}
+.btn-yellow{
+    background-color: yellow;
+    color: black;
+}
+.btn-outline{
+    background-color: transparent;
+    color: white;
+    border: 2px solid #ccc;
+}
+#couch{
+    position: absolute;
+    top: 100px;
+    right: 40px;
+    width: 600px;
+}
+#dots{
+    position: absolute;
+    top: 150px;
+    right: 100px;
+    width: 200px;
+    opacity: 0.5;
+}

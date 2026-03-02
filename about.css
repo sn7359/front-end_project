@@ -1,0 +1,219 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main {
+    position: relative;
+}
+
+#b1 {
+    border: none;
+    border-radius: 25px;
+    width: 150px;
+    background-color: rgb(83, 168, 83);
+    color: white;
+}
+
+#b1:hover {
+    opacity: 0.8;
+}
+
+a:hover {
+    color: rgb(83, 168, 83) !important;
+}
+
+#about {
+    color: rgb(83, 168, 83);
+}
+.logo {
+    color: rgb(83, 168, 83);
+}
+.about-us{
+    height: 500px;
+    background-color: rgb(83, 168, 83);
+    display: flex;
+    justify-content: center;
+}
+.aboutus-tt{
+    position: absolute;
+    top: 200px;
+    text-align: center;
+}
+#au-footer{
+    background-color: rgb(75, 139, 75);
+    height: 60px;
+    top: 450px;
+    position: absolute;
+}
+.aboutus-img{
+  float: right;
+  height: 400px;
+  width: 550px;
+}
+.bullet::before {
+  content: "✅ ";
+}
+
+.read-more {
+  border-radius: 25px;
+  background-color: rgb(83, 168, 83);
+  border: none;
+  width: 125px;
+  padding: 7px;
+}
+.first-div{
+    margin-top: 100px;
+    margin-right: 30px;
+    margin-left: 30px;
+    margin-bottom: 100px;
+}
+.second-div {
+  height: 200px;
+  background-color: rgb(237, 237, 236);
+}
+
+.courses-list {
+  display: flex;
+  gap: 200px;
+  font-size: 50px;
+  font-weight: bold;
+  color: rgb(83, 168, 83);
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.courses-list1 {
+  font-size: 15px;
+  font-weight: lighter;
+  color: grey;
+  display: flex;
+  justify-content: center;
+  line-height: 20px;
+}
+.fourth-div{
+    background-color: white;
+    height: 500px;
+}
+.fourth-div1{
+  display: flex;
+  gap: 12px;
+}
+.courses-tt{
+  color: rgb(74, 73, 73);
+  margin-left: 82px;
+  margin-top: 50px;
+}
+.hr{
+  width: 130px;
+  background-color: rgb(83, 168, 83);
+  height: 0.5px;
+  margin-top: 63px;
+}
+.courses-p{
+    margin-left: 82px;
+    line-height: 2px;
+}
+#t-name{
+    margin-left: 110px;
+    margin-top: 15px;
+}
+#t-who{
+    margin-left: 110px;
+    margin-top: 40px;
+    font-size: smaller;
+    color: grey;
+}
+#rating{
+    position: absolute;
+    margin-left: 130px;
+    margin-top: 65px;
+}
+#t1{
+    height: 300px;
+    position: relative;
+}
+.t-img1{
+    position: absolute;
+    top: 20px;
+    left: -25px;
+}
+.feedback{
+    position: absolute;
+    margin-left: 110px;
+    margin-top: 120px;
+}
+.quote{
+    margin-bottom: 10px;
+}
+.quote1{
+    margin-top: 10px;
+}
+.fifth-div{
+  background-color: rgb(239, 237, 237);
+  height: 500px;
+}
+.socials{
+  display: flex;
+  gap: 7px;
+  justify-content: center;
+}
+.socials1{
+  display: flex;
+  gap: 10px;
+  margin-left: 30px;
+}
+.list1{
+  position: absolute;
+  margin-left: 50px;
+  margin-top: 80px;
+}
+.lists{
+  display: flex;
+gap: 30px;
+}
+.list2{
+  margin-top: 80px;
+  margin-left: 400px;
+}
+.list3{
+  margin-top: 80px;
+  /* margin-left: 300px; */
+}
+li{
+  color: grey;
+}
+.subscribe-container {
+      display: flex;
+      /* width: 300px; */
+      border: 1px solid #ccc;
+      border-radius: 50px;
+      overflow: hidden;
+    }
+
+.subscribe-input {
+      flex: 1;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 50px 0 0 50px;
+      outline: none;
+    }
+
+.subscribe-button {
+      background-color: #5dd693;
+      color: white;
+      border: none;
+      padding: 10px 25px;
+      border-radius: 0 50px 50px 0;
+      cursor: pointer;
+    }
+footer{
+  position: absolute;
+  background-color: rgb(211, 207, 207);
+  height: 100px;
+  width: 80%;
+  margin-top: 350px;
+  margin-left: 140px;
+}
